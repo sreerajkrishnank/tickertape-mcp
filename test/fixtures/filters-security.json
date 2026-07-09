@@ -1,0 +1,402 @@
+{
+  "success": true,
+  "data": {
+    "filters": {
+      "Valuation": [
+        {
+          "_id": "6a1d6f211aa1f891ebcbfb3a",
+          "label": "marketCapitalizationMln",
+          "display": "Market Cap",
+          "short": "Market Cap",
+          "def": "Market capitalisation of a company in Millions",
+          "category": "Valuation",
+          "unit": "$Mn",
+          "premium": false,
+          "ui": [
+            {
+              "type": "slider",
+              "min": 0,
+              "max": 5204124.11,
+              "elem": []
+            }
+          ]
+        },
+        {
+          "_id": "6a06a0e10149fd943fa486f9",
+          "label": "priceEarningsTtm",
+          "display": "PE Ratio (TTM)",
+          "short": "PE Ratio (TTM)",
+          "def": "Close price divided by the earnings per share, excluding extraordinary items, for the most recent financial year",
+          "category": "Valuation",
+          "unit": null,
+          "premium": false,
+          "ui": [
+            {
+              "type": "slider",
+              "min": 0,
+              "max": 6909.1,
+              "elem": []
+            }
+          ]
+        },
+        {
+          "_id": "6a06a0e10149fd943fa4882f",
+          "label": "forwardPriceEarnings",
+          "display": "Forward PE Ratio",
+          "short": "Fwd PE Ratio",
+          "def": "Close price divided by the estimated EPS for the current financial year",
+          "category": "Valuation",
+          "unit": null,
+          "premium": true,
+          "ui": [
+            {
+              "type": "slider",
+              "min": 0,
+              "max": 10000,
+              "elem": []
+            }
+          ]
+        },
+        {
+          "_id": "6a1662b78c01eb65955bc595",
+          "label": "expenseRatio,100,*",
+          "display": "Expense Ratio",
+          "short": "Expense Ratio",
+          "def": "The operating and administrative costs of running the fund measured as the percentage of fund assets",
+          "category": "Valuation",
+          "unit": "%",
+          "premium": false,
+          "ui": [
+            {
+              "type": "slider",
+              "min": 0,
+              "max": 95,
+              "elem": []
+            }
+          ]
+        },
+        {
+          "_id": "6a1ecd3a1aa1f891eb268e62",
+          "label": "totalAssets",
+          "display": "AUM",
+          "short": "AUM",
+          "def": "Total assets under management for the ETF in USD",
+          "category": "Valuation",
+          "unit": "$B",
+          "premium": false,
+          "ui": [
+            {
+              "type": "slider",
+              "min": 0,
+              "max": 797923033000000,
+              "elem": []
+            }
+          ]
+        }
+      ],
+      "Price & Volume": [
+        {
+          "_id": "6a06a0e10149fd943fa486fd",
+          "label": "prevClosePrice",
+          "display": "Close Price",
+          "short": "Close Price",
+          "def": "This is the close price from the day stock last traded",
+          "category": "Price & Volume",
+          "unit": "$",
+          "premium": false,
+          "ui": [
+            {
+              "type": "slider",
+              "min": 0,
+              "max": 748250,
+              "elem": []
+            }
+          ]
+        },
+        {
+          "_id": "6a06a0e10149fd943fa486f6",
+          "label": "week52High",
+          "display": "52-Week High",
+          "short": "52W High",
+          "def": "Highest price the stock has traded at in the last 52 weeks",
+          "category": "Price & Volume",
+          "unit": "$",
+          "premium": false,
+          "ui": [
+            {
+              "type": "slider",
+              "min": 0,
+              "max": 930000,
+              "elem": []
+            }
+          ]
+        },
+        {
+          "_id": "6a104fee8c01eb6595a48674",
+          "label": "week52High,prevClosePrice,-,week52High,/,100,*",
+          "display": "% Away From 52W High",
+          "short": "% Away From 52W High",
+          "def": "52W high price divided by the close price minus one",
+          "category": "Price & Volume",
+          "unit": "%",
+          "premium": false,
+          "ui": [
+            {
+              "type": "slider",
+              "min": -7647.26,
+              "max": 100,
+              "elem": []
+            }
+          ]
+        },
+        {
+          "_id": "6a1662258c01eb65954d1cc4",
+          "label": "1YReturn,100,*",
+          "display": "1Y Return",
+          "short": "1Y Return",
+          "def": "This is the percentage change in the company's stock price over the previous 52 weeks",
+          "category": "Price & Volume",
+          "unit": "%",
+          "premium": false,
+          "ui": [
+            {
+              "type": "slider",
+              "min": -99.99,
+              "max": 34979900,
+              "elem": []
+            }
+          ]
+        }
+      ],
+      "Dividend": [
+        {
+          "_id": "6a104fee8c01eb6595a48686",
+          "label": "dividendYieldPercent",
+          "display": "Dividend Yield",
+          "short": "Div Yield",
+          "def": "Dividend Per Share for the most recent financial year divided by the close price",
+          "category": "Dividend",
+          "unit": "%",
+          "premium": false,
+          "ui": [
+            {
+              "type": "slider",
+              "min": 0,
+              "max": 99999999.99,
+              "elem": []
+            }
+          ]
+        }
+      ],
+      "Profitability": [
+        {
+          "_id": "6a125f488c01eb65953374b9",
+          "label": "returnOnEquityTtm,100,*",
+          "display": "Return on Equity",
+          "short": "Return on Equity",
+          "def": "Net income divided by the average common equity for the most recent financial year",
+          "category": "Profitability",
+          "unit": "%",
+          "premium": false,
+          "ui": [
+            {
+              "type": "slider",
+              "min": -41844.45,
+              "max": 422.24,
+              "elem": []
+            }
+          ]
+        }
+      ],
+      "Classification": [
+        {
+          "_id": "6a1d96041aa1f891eb030825",
+          "label": "sector",
+          "display": "Sector",
+          "short": "Sector",
+          "def": "",
+          "category": "Classification",
+          "unit": null,
+          "premium": false,
+          "ui": [
+            {
+              "type": "list",
+              "elem": [
+                {
+                  "name": "Basic Materials",
+                  "label": "Basic Materials"
+                },
+                {
+                  "name": "Capital Markets",
+                  "label": "Capital Markets"
+                },
+                {
+                  "name": "Communication Services",
+                  "label": "Communication Services"
+                },
+                {
+                  "name": "Consumer Cyclical",
+                  "label": "Consumer Cyclical"
+                },
+                {
+                  "name": "Consumer Defensive",
+                  "label": "Consumer Defensive"
+                },
+                {
+                  "name": "ETF",
+                  "label": "ETF"
+                },
+                {
+                  "name": "Energy",
+                  "label": "Energy"
+                },
+                {
+                  "name": "Financial Services",
+                  "label": "Financial Services"
+                },
+                {
+                  "name": "Financials",
+                  "label": "Financials"
+                },
+                {
+                  "name": "Healthcare",
+                  "label": "Healthcare"
+                },
+                {
+                  "name": "Industrials",
+                  "label": "Industrials"
+                },
+                {
+                  "name": "Other",
+                  "label": "Other"
+                },
+                {
+                  "name": "Real Estate",
+                  "label": "Real Estate"
+                },
+                {
+                  "name": "Technology",
+                  "label": "Technology"
+                },
+                {
+                  "name": "Utilities",
+                  "label": "Utilities"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "_id": "6a1d94d01aa1f891ebf79b5a",
+          "label": "industry",
+          "display": "Sub-Sector",
+          "short": "Sub-Sector",
+          "def": null,
+          "category": "Classification",
+          "unit": null,
+          "premium": false,
+          "ui": [
+            {
+              "type": "list",
+              "elem": [
+                {
+                  "name": "Advertising Agencies",
+                  "label": "Advertising Agencies"
+                },
+                {
+                  "name": "Aerospace & Defense",
+                  "label": "Aerospace & Defense"
+                },
+                {
+                  "name": "Aggressive Allocation",
+                  "label": "Aggressive Allocation"
+                },
+                {
+                  "name": "Agricultural Inputs",
+                  "label": "Agricultural Inputs"
+                },
+                {
+                  "name": "Airlines",
+                  "label": "Airlines"
+                },
+                {
+                  "name": "Airports & Air Services",
+                  "label": "Airports & Air Services"
+                },
+                {
+                  "name": "Aluminum",
+                  "label": "Aluminum"
+                },
+                {
+                  "name": "Apparel Manufacturing",
+                  "label": "Apparel Manufacturing"
+                },
+                {
+                  "name": "Apparel Retail",
+                  "label": "Apparel Retail"
+                },
+                {
+                  "name": "Asset Management",
+                  "label": "Asset Management"
+                },
+                {
+                  "name": "Auto & Truck Dealerships",
+                  "label": "Auto & Truck Dealerships"
+                },
+                {
+                  "name": "Auto Manufacturers",
+                  "label": "Auto Manufacturers"
+                },
+                {
+                  "name": "Auto Parts",
+                  "label": "Auto Parts"
+                },
+                {
+                  "name": "Automobiles & Auto Parts",
+                  "label": "Automobiles & Auto Parts"
+                },
+                {
+                  "name": "Bank Loan",
+                  "label": "Bank Loan"
+                },
+                {
+                  "name": "Banking Services",
+                  "label": "Banking Services"
+                },
+                {
+                  "name": "Banks - Diversified",
+                  "label": "Banks - Diversified"
+                },
+                {
+                  "name": "Banks - Regional",
+                  "label": "Banks - Regional"
+                },
+                {
+                  "name": "Beverages - Brewers",
+                  "label": "Beverages - Brewers"
+                },
+                {
+                  "name": "Beverages - Non-Alcoholic",
+                  "label": "Beverages - Non-Alcoholic"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "order": {
+      "Price & Volume": 1,
+      "Profitability": 2,
+      "Financial Ratios": 3,
+      "Growth": 4,
+      "Valuation": 5,
+      "Analyst Ratings": 6,
+      "Ownership": 7,
+      "Technical Indicators": 8,
+      "Income Statement": 9,
+      "Balance Sheet & Cash Flow": 10,
+      "Dividend": 11
+    }
+  }
+}

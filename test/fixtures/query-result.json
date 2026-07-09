@@ -1,0 +1,62 @@
+{
+  "success": true,
+  "data": {
+    "result": [
+      {
+        "assetId": "6915ef90bca132e6625fc562",
+        "ticker": "NVDA",
+        "name": "NVIDIA Corporation",
+        "type": "stock",
+        "slug": "/us-stocks/nvidia-corporation-NVDA",
+        "sector": "Technology",
+        "industry": "Semiconductors",
+        "exchange": "NASDAQ",
+        "metrics": {
+          "priceEarningsTtm": 29.9464,
+          "1YReturn,100,*": 27.582176497427973,
+          "dividendYieldPercent": 0.02,
+          "week52High,prevClosePrice,-,week52High,/,100,*": 13.605375665514147,
+          "marketCapitalizationMln": 5204124.1068,
+          "marketCapLabel": "Mega Cap"
+        }
+      },
+      {
+        "assetId": "6915ed19bca132e6620dfcf9",
+        "ticker": "AAPL",
+        "name": "Apple Inc.",
+        "type": "stock",
+        "slug": "/us-stocks/apple-inc-AAPL",
+        "sector": "Technology",
+        "industry": "Consumer Electronics",
+        "exchange": "NASDAQ",
+        "metrics": {
+          "priceEarningsTtm": 37.8065,
+          "1YReturn,100,*": 48.237714774336645,
+          "dividendYieldPercent": 0.33999999999999997,
+          "week52High,prevClosePrice,-,week52High,/,100,*": 2.12350346565846,
+          "marketCapitalizationMln": 4528552.2801,
+          "marketCapLabel": "Mega Cap"
+        }
+      },
+      {
+        "assetId": "6915ef90bca132e6625fc4d9",
+        "ticker": "MSFT",
+        "name": "Microsoft Corporation",
+        "type": "stock",
+        "slug": "/us-stocks/microsoft-corporation-MSFT",
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "exchange": "NASDAQ",
+        "metrics": {
+          "priceEarningsTtm": null,
+          "1YReturn,100,*": -21.427210344676382,
+          "dividendYieldPercent": 0.91,
+          "week52High,prevClosePrice,-,week52High,/,100,*": 29.436338180759048,
+          "marketCapitalizationMln": 3090451.7919,
+          "marketCapLabel": "Mega Cap"
+        }
+      }
+    ],
+    "count": 794
+  }
+}
